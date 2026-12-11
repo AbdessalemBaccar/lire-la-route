@@ -1,0 +1,4 @@
+model,imgsz,mAP50,mAP50_95,precision,recall
+test_640_model_at_640,640,0.764,0.7,0.817,0.639
+test_640_model_at_416,416,0.669,0.579,0.642,0.584
+test_416_model_at_416,416,0.704,0.622,0.75,0.596

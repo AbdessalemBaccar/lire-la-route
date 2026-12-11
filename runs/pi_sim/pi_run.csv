@@ -1,0 +1,7 @@
+setup,detector_ms,FPS,expected,announced,unmatched_alerts,mean_delay_s,max_delay_s,peak_memory_MB
+PC (GTX 1650),26.6,29.7,44,32,17,0.5,2.45,-
+"Pi 5 sim, onnx_640",148.9,6.3,44,32,17,0.76,1.01,1172
+"Pi 5 sim, onnx_416",68.8,12.6,44,34,9,0.47,2.48,1073
+"Pi 5 sim, openvino_int8_640",110.6,8.8,44,34,20,0.48,0.99,1191
+"Pi 5 sim, ft416_onnx",66.2,12.6,44,31,15,0.41,2.47,1071
+"Pi 5 sim, ft416_openvino_int8",44.1,18.1,44,30,15,0.36,2.44,1169

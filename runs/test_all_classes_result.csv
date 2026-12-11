@@ -1,0 +1,64 @@
+class,result,announced,picture
+prio_give_way,correct,prio_give_way,drawing
+prio_stop,correct,prio_stop,drawing
+prio_priority_road,correct,prio_priority_road,drawing
+forb_speed_over_5,correct,forb_speed_over_50 forb_speed_over_5,drawing
+forb_speed_over_10,wrong,forb_speed_over_110,drawing
+forb_speed_over_20,correct,forb_speed_over_20,drawing
+forb_speed_over_30,wrong,forb_speed_over_90,drawing
+forb_speed_over_40,correct,forb_speed_over_40,drawing
+forb_speed_over_50,correct,forb_speed_over_50,drawing
+forb_speed_over_60,correct,forb_speed_over_60,drawing
+forb_speed_over_70,correct,forb_speed_over_70,drawing
+forb_speed_over_80,correct,forb_speed_over_90 forb_speed_over_80,drawing
+forb_speed_over_90,missed,,drawing
+forb_speed_over_100,correct,forb_speed_over_100 forb_speed_over_110,drawing
+forb_speed_over_110,missed,,drawing
+forb_speed_over_120,correct,forb_speed_over_120,real crop
+forb_speed_over_130,correct,forb_speed_over_80 forb_speed_over_130,drawing
+forb_no_entry,correct,forb_no_entry,drawing
+forb_no_parking,correct,forb_no_parking,drawing
+forb_no_stopping,correct,forb_no_stopping,drawing
+forb_overtake_car,correct,forb_overtake_car,drawing
+forb_overtake_trucks,correct,forb_overtake_trucks,drawing
+forb_trucks,wrong,forb_speed_over_50,drawing
+forb_turn_left,correct,forb_turn_left forb_overtake_trucks,drawing
+forb_turn_right,correct,forb_turn_right,drawing
+forb_weight_over_3.5t,correct,forb_weight_over_3.5t,real crop
+forb_weight_over_7.5t,correct,forb_weight_over_7.5t,real crop
+forb_u_turn,correct,forb_u_turn,drawing
+info_bus_station,missed,,drawing
+info_crosswalk,correct,info_crosswalk,drawing
+info_highway,missed,,drawing
+info_one_way,correct,info_one_way,drawing
+info_parking,correct,info_parking,drawing
+info_taxi_parking,missed,,drawing
+warn_children,wrong,warn_crosswalk,drawing
+warn_construction,correct,warn_sharp_left_curve warn_construction,drawing
+warn_crosswalk,missed,,drawing
+warn_cyclists,correct,warn_roundabout warn_cyclists,drawing
+warn_left_curve,correct,warn_left_curve,drawing
+warn_right_curve,correct,warn_right_curve,drawing
+warn_domestic_animals,wrong,warn_wild_animals,drawing
+warn_other_dangers,correct,warn_other_dangers,drawing
+warn_poor_road_surface,correct,warn_poor_road_surface,drawing
+warn_roundabout,correct,warn_roundabout,drawing
+warn_sharp_left_curve,correct,warn_sharp_left_curve,drawing
+warn_sharp_right_curve,missed,,drawing
+warn_slippery_road,correct,warn_slippery_road,drawing
+warn_hump,correct,warn_hump,drawing
+warn_traffic_light,correct,warn_sharp_right_curve warn_traffic_light,drawing
+warn_tram,missed,,drawing
+warn_two_way_traffic,correct,warn_sharp_left_curve warn_two_way_traffic,drawing
+warn_wild_animals,correct,warn_wild_animals,drawing
+mand_bike_lane,missed,,drawing
+mand_go_left,correct,mand_go_left,drawing
+mand_go_left_right,missed,,drawing
+mand_go_right,missed,,drawing
+mand_go_straight,correct,mand_go_straight forb_speed_over_110,drawing
+mand_go_straight_left,correct,mand_go_straight_left,drawing
+mand_go_straight_right,correct,mand_go_straight_right,drawing
+mand_pass_left,correct,mand_pass_left,drawing
+mand_pass_left_right,correct,mand_pass_left_right,real crop
+mand_pass_right,correct,mand_pass_right,drawing
+mand_roundabout,correct,mand_roundabout,real crop

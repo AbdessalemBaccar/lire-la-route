@@ -1,0 +1,5 @@
+model,test_set,mAP50,mAP50_95,precision,recall
+old,streetsignset,0.764,0.7,0.817,0.639
+new,streetsignset,0.806,0.737,0.821,0.692
+old,tunisia,0.385,0.285,0.63,0.438
+new,tunisia,0.468,0.36,0.614,0.407

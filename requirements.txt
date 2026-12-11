@@ -1,0 +1,14 @@
+ultralytics
+opencv-python
+onnx
+onnxruntime
+openvino
+nncf
+pyyaml
+arabic-reshaper
+python-bidi
+yt-dlp
+imageio-ffmpeg
+reportlab
+pygments
+pypdfium2
